@@ -167,7 +167,7 @@ Our research has advanced three complementary areas:
 
 To make these analyses reproducible, our group contributed to the **Weather-Outage Resilience Dataset (WORD)**, an open data-processing framework that integrates weather and electricity outage records for systematic resilience research.
 
-**Selected research contributions:** [Topology- and voltage-aware fragility (IEEE PES GM, 2026)](https://doi.org/10.1109/PESGM58988.2026.11693233) · [Statistical and Bayesian resilience modeling (2025 preprint)](https://arxiv.org/abs/2511.03043) · [Extreme-winter generator vulnerability (2026 preprint)](https://arxiv.org/abs/2610.04368) · [WORD data-processing repository](https://ieee-dataport.org/documents/word-weather-outage-resilience-dataset)
+**Selected research contributions:** [Topology- and voltage-aware fragility (IEEE PES GM, 2026)](https://doi.org/10.1109/PESGM58988.2026.11693233) · [WORD data-processing repository](https://ieee-dataport.org/documents/word-weather-outage-resilience-dataset)
 
 This research brings together power systems, climate and weather analysis, statistical learning, and infrastructure resilience through multi-institutional collaborations.
 
@@ -239,7 +239,7 @@ Our contributions span three interconnected areas:
   </p>
 </div>
 
-**Selected research contributions:** [Risk-Based Resilience Planning (IEEE TSTE, 2023)](https://doi.org/10.1109/TSTE.2022.3220561) · [SPAR-OPF: Scalable Stochastic Optimization (2025 preprint)](https://arxiv.org/abs/2504.13933) · [Stochastic DG Siting and Sizing (EPSR, 2026)](https://doi.org/10.1016/j.epsr.2026.113689)
+**Selected research contributions:** [Risk-Based Resilience Planning (IEEE TSTE, 2023)](https://doi.org/10.1109/TSTE.2022.3220561) · [Stochastic DG Siting and Sizing (EPSR, 2026)](https://doi.org/10.1016/j.epsr.2026.113689)
 
 This research program integrates foundational stochastic optimization, network-level resilience planning, and large-scale grid analytics through federally funded and utility-partnered projects.
 
