@@ -86,6 +86,10 @@ profiles:
   - align: right
     image: Casey_Pic.jpg
     content: Casey.md
+    milestones:
+      - title: Preliminary exam — lab photo
+        image: assets/img/milestones/casey-preliminary-exam-lab.png
+        alt: Casey with SCALE Lab members at the preliminary exam on 4 December 2026
     image_circular: false # crops the image to make it circular
   # Alumni: newest graduation first; former postdocs use their lab departure.
   # Keep the existing order within the same semester when exact dates are unknown.
