@@ -16,20 +16,6 @@ profiles:
     image: 
     content: CurrentPhDStudents_Filler.md
     image_circular: false # crops the image to make it circular
-  - align: lright
-    image: Sajjad.jpg
-    content: Sajjad.md
-    milestones:
-      - title: Final defense
-        image: assets/img/milestones/sajjad-final-defense.png
-        alt: Sajjad with Anamika Dubey and Anjan Bose at his PhD final defense on 7 December 2026
-    career: Associate Integration and Automation Engineer, Schweitzer Engineering Laboratories (SEL), Pullman, WA, while finishing his PhD.
-    updates:
-      - label: Preliminary defense
-        url: https://www.linkedin.com/posts/sajjad30148_phdcandidate-powersystems-gridresilience-ugcPost-7391660994286174208-amvv
-      - label: EPRI internship
-        url: https://www.linkedin.com/posts/sajjad30148_internship-powersystems-epri-activity-7330565740242067456-FDvW
-    image_circular: false # crops the image to make it circular
   - align: left
     image: NKG_Professional_Pic.jpg
     content: Ninad.md
@@ -102,7 +88,21 @@ profiles:
   # Alumni: newest graduation first; former postdocs use their lab departure.
   # Keep the existing order within the same semester when exact dates are unknown.
   - section: alumni
-    align: left
+    align: right
+    image: Sajjad.jpg
+    content: Sajjad.md
+    milestones:
+      - title: Final defense
+        image: assets/img/milestones/sajjad-final-defense.png
+        alt: Sajjad with Anamika Dubey and Anjan Bose at his PhD final defense on 7 December 2026
+    career: Associate Integration and Automation Engineer, Schweitzer Engineering Laboratories (SEL), Pullman, WA.
+    updates:
+      - label: Preliminary defense
+        url: https://www.linkedin.com/posts/sajjad30148_phdcandidate-powersystems-gridresilience-ugcPost-7391660994286174208-amvv
+      - label: EPRI internship
+        url: https://www.linkedin.com/posts/sajjad30148_internship-powersystems-epri-activity-7330565740242067456-FDvW
+    image_circular: false # crops the image to make it circular
+  - align: left
     image: daniel-glover.png
     content: Daniel.md
     career: Lead Engineer, Eaton Research Labs, Eaton; working remotely on advanced computational methods for power systems.
