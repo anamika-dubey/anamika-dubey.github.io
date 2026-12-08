@@ -19,6 +19,10 @@ profiles:
   - align: lright
     image: Sajjad.jpg
     content: Sajjad.md
+    milestones:
+      - title: Final defense
+        image: assets/img/milestones/sajjad-final-defense.png
+        alt: Sajjad with Anamika Dubey and Anjan Bose at his PhD final defense on 7 December 2026
     career: Associate Integration and Automation Engineer, Schweitzer Engineering Laboratories (SEL), Pullman, WA, while finishing his PhD.
     updates:
       - label: Preliminary defense
@@ -65,6 +69,10 @@ profiles:
   - align: right
     image: Anup_Pic.jpg
     content: Anup.md
+    milestones:
+      - title: Preliminary exam
+        image: assets/img/milestones/anup-preliminary-exam.png
+        alt: Anup with Anamika Dubey and Anjan Bose at his preliminary exam on 7 December 2026
     image_circular: false # crops the image to make it circular
   - align: left
     image: Kunal_Pic.png
