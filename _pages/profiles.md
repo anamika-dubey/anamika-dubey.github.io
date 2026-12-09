@@ -97,6 +97,8 @@ profiles:
         alt: Sajjad with Anamika Dubey and Anjan Bose at his PhD final defense on 7 December 2026
     career: Associate Integration and Automation Engineer, Schweitzer Engineering Laboratories (SEL), Pullman, WA.
     updates:
+      - label: Final defense announcement
+        url: https://lnkd.in/p/gGquXdX8
       - label: Preliminary defense
         url: https://www.linkedin.com/posts/sajjad30148_phdcandidate-powersystems-gridresilience-ugcPost-7391660994286174208-amvv
       - label: EPRI internship
