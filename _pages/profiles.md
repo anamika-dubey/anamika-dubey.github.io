@@ -44,8 +44,18 @@ profiles:
         url: https://www.linkedin.com/posts/charlotte-wertz_happy-to-announce-that-i-have-passed-my-preliminary-share-7355952932904689665-CKFg/
     image_circular: false # crops the image to make it circular
   - align: left
-    image: Athul_Pic.png
+    image: athul-headshot-2026.png
     content: Athul.md
+    milestones:
+      - title: Preliminary exam — committee photo
+        image: assets/img/milestones/athul-preliminary-exam-committee.png
+        alt: Athul with his committee attending in person and remotely at his preliminary exam on 8 July 2026
+      - title: Preliminary exam — presentation photo
+        image: assets/img/milestones/athul-preliminary-exam-presentation.png
+        alt: Athul beside his preliminary exam title slide on 8 July 2026, with student ID covered
+      - title: Preliminary exam — lab photo
+        image: assets/img/milestones/athul-preliminary-exam-lab.png
+        alt: Athul with friends and lab members at his preliminary exam on 8 July 2026
     updates:
       - label: Preliminary defense
         url: https://www.linkedin.com/posts/athul-jose-p_phd-phdlife-research-ugcPost-7480774880444219393-hL14
