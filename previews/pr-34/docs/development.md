@@ -1,4 +1,6 @@
-# Editing the website
+# Website development guide
+
+This guide is for contributors making direct edits to the website's source files.
 
 For updates, contact [Aryan](mailto:aryan.r.jha@gmail.com). For collaborator access, contact [Anamika](mailto:anamika.dubey@wsu.edu) with your GitHub username.
 
